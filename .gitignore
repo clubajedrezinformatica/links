@@ -1,5 +1,9 @@
+.states
+assets/external/
 venv
 *.db
 *.py[cod]
 .web
 __pycache__/
+.vercel
+.env*.local

@@ -14,7 +14,7 @@ def colleges() -> rx.Component:
         rx.spacer(),
         rx.spacer(),
         rx.spacer(),
-        rx.responsive_grid(
+        rx.grid(
             link_college(
                 "images/fahce-unlp.png",
                 "https://www.fahce.unlp.edu.ar/",
@@ -35,8 +35,8 @@ def colleges() -> rx.Component:
                 "https://www.argentina.gob.ar/economia/conocimiento/argentina-programa",
                 "Plan Argentina Programa de la Secretaría del Conocimiento del Ministerio de Economía de la Nación",
             ),
-            columns=[1, 2, 4],
-            gap=Size.LARGE.value,
+            columns=rx.breakpoints(initial="1", sm="2", lg="3"),
+            spacing="4",
         ),
         width="100%",
         align_items="center",

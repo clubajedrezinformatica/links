@@ -4,7 +4,7 @@ from .colors import Color as Color, TextColor as TextColor
 from .fonts import Font as Font, FontWeight as FontWeight
 
 # Constants
-MAX_WIDTH = "760px"
+MAX_WIDTH = "1000px"
 
 STYLESHEETS = [
     "https://fonts.googleapis.com/css2?family=Comfortaa:wght@500&display=swap"
@@ -27,7 +27,7 @@ class Size(Enum):
 # Styles
 BASE_STYLE = {
     "background_color": Color.BACKGROUND_OPTIONAL.value,
-    rx.Button: {
+    rx.button: {
         "width": "100%",
         "height": "100%",
         "padding": Size.SMALL.value,
@@ -37,27 +37,27 @@ BASE_STYLE = {
         "white_space": "normal",
         "text_align": "start",
     },
-    rx.Link: {"text_decoration": "none", "_hover": {}},
+    rx.link: {"text_decoration": "none", "_hover": {}},
 }
 
 navbar_title_style = dict(
     font_family=Font.LOGO.value,
     font_weight=FontWeight.MEDIUM.value,
-    font_size=Size.NOT_SO_BIG.value,
+    font_size="4",
 )
 
 title_style = dict(
-    width="100%", padding_top=Size.DEFAULT.value, color=Color.PRIMARY.value
+    width="100%", padding_top="4", color=Color.PRIMARY.value
 )
 
 link_title_style = dict(
     width="100%",
-    padding_top=Size.DEFAULT.value,
+    padding_top="4",
     color=Color.PRIMARY.value,
 )
 
 button_title_style = dict(
-    font_size=Size.DEFAULT.value, font_weight="bold", color=TextColor.BODY.value
+    font_size="4", font_weight="bold", color=TextColor.BODY.value
 )
 
-button_body_style = dict(font_size=Size.MEDIUM.value, color=TextColor.FOOTER.value)
+button_body_style = dict(font_size="2", color=TextColor.FOOTER.value)

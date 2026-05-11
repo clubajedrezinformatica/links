@@ -11,7 +11,7 @@ def header() -> rx.Component:
         rx.hstack(
             rx.avatar(
                 name="Mauro Kein",
-                size="xl",
+                size="6",
                 src="images/profile_2.jpg",
                 padding="2px",
                 border="4px",
@@ -20,11 +20,11 @@ def header() -> rx.Component:
             rx.vstack(
                 rx.heading(
                     "Mauro Kein",
-                    size="lg",
+                    size="6",
                 ),
                 rx.text("@maurokein", margin_top=Size.ZERO.value),
                 align_items="start",
-                spacing=Size.DEFAULT.value,
+                spacing="4",
             ),
             align_items="start",
         ),
@@ -42,10 +42,10 @@ def header() -> rx.Component:
             rx.text(
                 "Soy docente, investigador y desarrollador de software. Investigo las nuevas materialidades y sus efectos en la era digital. Escribo sobre los cruces posibles entre las ciencias humanas y las nuevas tecnologías en el mundo contemporáneo.",
                 color=TextColor.BODY.value,
-                font_size=Size.DEFAULT.value,
+                font_size="4",
             ),
             align_items="start",
-            spacing=Size.SMALL.value,
+            spacing="2",
         ),
         title("Estudios y certificaciones"),
     )
